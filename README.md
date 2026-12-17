@@ -3,7 +3,7 @@
 Paste reviews, click **Analyze**, and see whether they are positive, neutral or negative.
 Runs 100% on your computer: no API keys, no paid services, no internet needed.
 
-![Review Mood web page](docs/screenshot.png)
+
 
 ## Features
 
