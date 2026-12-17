@@ -1,0 +1,9 @@
+# The project runs with the Python standard library only.
+# Everything below is OPTIONAL. Without it the app falls back automatically.
+
+# Better accuracy (needs the model downloaded once, then works offline):
+# transformers
+# torch
+
+# PNG chart from the terminal (-c / --chart):
+# matplotlib
